@@ -3,10 +3,10 @@
 1. Open 'Managed Software Center'
 2. Search for 'Docker'
 3. Install 'Docker'
-4. Open 'Docker'
-5. Go to 'Settings' (in the upper right corner of the Window)
+4. Open 'Docker' (if already open go to Docker symbol in upper right corner and choose "Dashboard"). Make sure in advance that you have enough disk space.
+5. Go to 'Settings' (wheel symbol in the upper right corner of the Window)
 6. Open Tab 'Resources' -> 'Advanced'
-7. Change 'Disk image location' to something on `goinfre`
+7. Change 'Disk image location' to something on `goinfre`. If error message occurs that location is not available ("Error invoking remote method 'desktop-go-backend': Error: {"message":"no such file or directory"}"), ignore it.
 8. 'Apply & Restart' and enjoy!
 
 If this doesn't work, try reinstalling. If that doesn't fix the error, contact Staff.
