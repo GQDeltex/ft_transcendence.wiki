@@ -15,7 +15,7 @@ If this doesn't work, try reinstalling. If that doesn't fix the error, contact S
 Follow instructions for your system in the Docker [Documentation](https://docs.docker.com/engine/install/). No more help here, sorry...
 
 # Run the Project
-There are two docker-compose files for the project. To make development easier, the development version is called simply `docker-compose.yaml` while the production version is called `docker-compose.prod.yaml`.
+There are two docker-compose files for the project. To make development easier, the development version is called simply `docker-compose.yaml` while the production version is called `docker-compose.prod.yaml`. Make sure you have a `.env` file with all the variables filled (copy from `example.env`).
 
 On the first start of the development version, installation can take a **long** time. Please be patient. If it doesn't crash it's still installing a bazillion node modules.
 ```bash
