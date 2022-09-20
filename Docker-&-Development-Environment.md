@@ -30,6 +30,14 @@ make all
 # or simply
 make
 ```
+
+# Install more NPM packages
+```bash
+docker-compose exec frontend npm install ...
+# or
+docker-compose exec backend npm install ...
+```
+
 # Clean your environment
 ```bash
 # This should stop and remove all containers and networks belonging to the project
