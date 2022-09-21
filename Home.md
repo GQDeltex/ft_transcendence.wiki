@@ -14,3 +14,8 @@ Notes:
 - Send every change in direction, not the position for ball, position for paddles
 - Fastify as backend (faster) [docs](https://docs.nestjs.com/techniques/performance)
 - swagger for api documentation [docs](https://docs.nestjs.com/openapi/introduction)
+
+Notes #2:
+- How to build authentication (passport.js, intra42 documentation)
+- Build game (p5.js? or just plain canvas)
+- 
