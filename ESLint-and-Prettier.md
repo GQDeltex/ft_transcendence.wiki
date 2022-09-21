@@ -9,8 +9,14 @@ ESLint, a linter, enforces coding practices and prevents common errors such as u
 
 1. Run as one time off
 ```bash
+# if you have installed node locally
 npm run format
 npm run lint
+# run in docker
+docker-compose exec frontend npm run format
+docker-compose exec frontend npm run dev
+docker-compose exec backend npm run format
+docker-compose exec backend npm run dev
 ```
 2. Format and lint on save
 - Install the recommended VSCode extensions
