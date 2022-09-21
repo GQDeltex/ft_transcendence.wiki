@@ -14,9 +14,9 @@ npm run format
 npm run lint
 # run in docker
 docker-compose exec frontend npm run format
-docker-compose exec frontend npm run dev
+docker-compose exec frontend npm run lint
 docker-compose exec backend npm run format
-docker-compose exec backend npm run dev
+docker-compose exec backend npm run lint
 ```
 2. Format and lint on save
 - Install the recommended VSCode extensions
