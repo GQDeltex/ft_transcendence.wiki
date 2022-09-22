@@ -19,6 +19,8 @@ There are two docker-compose files for the project. To make development easier, 
 
 On the first start of the development version, installation can take a **long** time. Please be patient. If it doesn't crash it's still installing a bazillion node modules.
 ```bash
+cp example.env .env
+# Fill the .env with stuff now
 # Thanks to the power of Makefiles you can simply run
 make dev
 ```
