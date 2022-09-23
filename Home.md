@@ -1,5 +1,6 @@
-Welcome to the ft_transcendence wiki!
+# Welcome to the ft_transcendence wiki!
 
+For startup instructions consult [README.md](https://github.com/GQDeltex/ft_transcendence/blob/main/README.md)
 
 Notes:
 - Typescript in strict mode
