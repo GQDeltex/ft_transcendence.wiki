@@ -21,3 +21,4 @@ Notes #2:
 - Build game (p5.js? or just plain canvas)
 - make video-view page (potentially) by category -> if time, add view-counter to videos
 - make videos wrap around when changing window size
+- use v-img for lazy-load and placeholders
