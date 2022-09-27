@@ -35,3 +35,17 @@ docker-compose exec backend npm run lint
 ```
 - Note: It only runs format and lint on save (⌘ S) not auto-save, for on auto-save consult Google as it requires more configuration
 3. Set up a pre-commit hook that run ESLint and Prettier. Consult Google for this.
+
+## Ignore
+To ignore ESLint for 1 line code, put this comment before this line
+
+```js
+/* eslint-disable */
+```
+
+To ignore type error for 1 line code, put this comment before this line
+
+```js
+/* eslint-disable */
+// @ts-ignore
+```
