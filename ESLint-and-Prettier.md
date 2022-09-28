@@ -13,10 +13,7 @@ ESLint, a linter, enforces coding practices and prevents common errors such as u
 npm run format
 npm run lint
 # run in docker
-docker-compose exec frontend npm run format
-docker-compose exec frontend npm run lint
-docker-compose exec backend npm run format
-docker-compose exec backend npm run lint
+make norm
 ```
 2. Format and lint on save
 - Install the recommended VSCode extensions
