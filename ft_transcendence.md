@@ -1,15 +1,9 @@
 [Subject](https://cdn.intra.42.fr/pdf/pdf/60319/en.subject.pdf)
-# Contents
-## I.1 Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-## I.2 Security concerns . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
-## I.3 User Account . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
-## I.4 Chat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
-## I.5 Game . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
-## II Submission and peer-evaluation 7
+
 
 ***
 
-## Chapter II
+## Chapter I
 Mandatory part
 This project is about creating a website for the mighty Pong contest!
 ## I.1 Overview
