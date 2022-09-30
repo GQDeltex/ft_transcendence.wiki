@@ -7,10 +7,10 @@ https://datatracker.ietf.org/doc/html/rfc1459
 ### Message Format Example
 ```json
 {
-  "prefix": "",
+  "from": 87342
   "command": "privmsg",
   "args": {
-    "recipient": "test",
+    "recipient": 83464,
     "message": "Hello World!"
   }
 }
