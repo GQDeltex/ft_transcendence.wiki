@@ -5,7 +5,7 @@ For startup instructions consult [README.md](https://github.com/GQDeltex/ft_tran
 Notes:
 - Typescript in strict mode
   > To create a new project with TypeScript's [strict](https://www.typescriptlang.org/tsconfig#strict) mode enabled, pass the --strict flag to the nest new command.
-- GraphQL
+- [GraphQL](https://graphql.org/)
 - [TypeORM](https://docs.nestjs.com/techniques/database)
 - [bcrypt](https://www.npmjs.com/package/bcrypt)
 - [validation](https://docs.nestjs.com/techniques/validation)
