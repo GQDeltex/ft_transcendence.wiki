@@ -17,6 +17,13 @@ You can easily remove or add more variables to the query.
 
 ```graphql 
 query {
+  users {
+    username
+    id
+  }
+}
+
+query {
   userByName(username: "user_name") {
     id
     username
