@@ -15,3 +15,16 @@
 13. wait for the reviewer and answer possible questions
 
 
+# How to update the working branch from main?
+
+1. git checkout main
+2. git pull
+3. git checkout [working branch]
+4. git pull
+5. in case of uncommitted files stash or commit them
+6. git merge main
+7. git stash apply in case you stashed before
+8. resolve merge conflicts [maybe commit]
+9. git push
+
+
