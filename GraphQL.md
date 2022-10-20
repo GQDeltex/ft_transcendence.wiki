@@ -7,6 +7,8 @@
 
 ## How to use?
 1. In your browser goto http://localhost:8080/graphql
+change inside of the settings the 
+  "request.credentials": "include",
 
 It may take some time for the container to start and run. Especially on the school MACs. Be patient. 😄
 
