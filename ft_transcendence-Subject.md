@@ -47,13 +47,13 @@ For obvious security reasons, any credentials, API keys, env variables etc... mu
 ***
 
 ## I.3 User Account
-• The user must login using the OAuth system of 42 intranet.
+• ✅ The user must login using the OAuth system of 42 intranet.
 
-• The user should be able to choose a unique name that will be displayed on the website.
+• ✅ The user should be able to choose a unique name that will be displayed on the website.
 
 • The user should be able to upload an avatar. If the user doesn’t upload an avatar, a default one must be set.
 
-• The user should be able to enable two-factor authentication. For instance, Google Authenticator or sending a text message to their phone.
+• ✅ The user should be able to enable two-factor authentication. For instance, Google Authenticator or sending a text message to their phone.
 
 • The user should be able to add other users as friends and see their current status (online, offline, in a game, and so forth).
 
@@ -68,7 +68,7 @@ You also have to create a chat for your users:
 
 • The user should be able to create channels (chat rooms) that can be either public, or private, or protected by a password.
 
-• The user should be able to send direct messages to other users.
+• ✅ The user should be able to send direct messages to other users.
 
 • The user should be able to block other users. This way, they will see no more messages from the account they blocked.
 
