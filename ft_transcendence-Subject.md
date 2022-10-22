@@ -72,11 +72,11 @@ You also have to create a chat for your users:
 
 • The user should be able to block other users. This way, they will see no more messages from the account they blocked.
 
-• ✅The user who has created a new channel is automatically set as the channel owner **_(todo)_** until they leave it.
+• The user who has created a new channel is automatically set as the channel owner ❗**_(todo)_** until they leave it.
 
-◦ ✅The channel owner can set a password required to access the channel, **_(todo)_**change it, and also remove it.
+◦ The channel owner can set a password required to access the channel, ❗**_(todo)_**change it, and also remove it.
 
-◦ ✅The channel owner is a channel administrator. **_(todo)_**They[Administrators] can set other users as administrators.
+◦ The channel owner is a channel administrator. ❗**_(todo)_**They[Administrators] can set other users as administrators.
 
 ◦ The administrators of a channel can ban or mute users for a limited time.
 
