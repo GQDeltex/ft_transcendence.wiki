@@ -74,9 +74,9 @@ You also have to create a chat for your users:
 
 • The user who has created a new channel is automatically set as the channel owner ❗**_(todo)_** until they leave it.
 
-◦ The channel owner can set a password required to access the channel, ❗**_(todo)_**change it, and also remove it.
+◦ ✅The channel owner can set a password required to access the channel, change it, and also remove it.
 
-◦ The channel owner is a channel administrator. ❗**_(todo)_**They[Administrators] can set other users as administrators.
+◦ ✅The channel owner is a channel administrator. They[Administrators] can set other users as administrators.
 
 ◦ The administrators of a channel can ban or mute users for a limited time.
 
