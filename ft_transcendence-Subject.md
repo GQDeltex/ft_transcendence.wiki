@@ -66,11 +66,11 @@ For obvious security reasons, any credentials, API keys, env variables etc... mu
 ## I.4 Chat
 You also have to create a chat for your users:
 
-• The user should be able to create channels (chat rooms) that can be either public, or private, or protected by a password.
+• ✅ The user should be able to create channels (chat rooms) that can be either public, or private, or protected by a password.
 
 • ✅ The user should be able to send direct messages to other users.
 
-• The user should be able to block other users. This way, they will see no more messages from the account they blocked.
+• The user should be able to block other users. ❗**_(todo)_** This way, they will see no more messages from the account they blocked.
 
 • The user who has created a new channel is automatically set as the channel owner ❗**_(todo)_** until they leave it.
 
