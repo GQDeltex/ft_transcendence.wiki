@@ -10,21 +10,21 @@ This project is about creating a website for the mighty Pong contest!
 Thanks to your website, users will play Pong with others. You will provide a nice user interface, a chat, and real-time multiplayer online games!
 Your work has to comply with the following rules:
 
-•✅  Your website backend must be written in NestJS.
+• ✅ Your website backend must be written in NestJS.
 
 • ✅ The frontend must be written with a TypeScript framework of your choice.
 
 • ✅ You are free to use any library you want to in this context. However, you must use the latest stable version of every library or framework used in your project.
 
-•✅  You must use a PostgreSQL database. That’s it, no other database.
+• ✅ You must use a PostgreSQL database. That’s it, no other database.
 
-• ✅Your website must be a single-page application. The user should be able to use the Back and Forward buttons of the browser.
+• ✅ Your website must be a single-page application. The user should be able to use the Back and Forward buttons of the browser.
 
 • Your website must be compatible with the latest stable up-to-date version of Google Chrome and one additional web browser of your choice.
 
 • The user should encounter no unhandled errors and no warnings when browsing the website.
 
-✅ • Everything has to be launch by a single call to: _docker-compose up --build_ 
+• ✅ Everything has to be launch by a single call to: _docker-compose up --build_ 
 
 When your computers in clusters run under Linux, you will use Docker in rootless mode for security reasons. This comes with 2 sideways: 
 1) your Docker runtime files must be located in /goinfre or /sgoinfre. 
@@ -35,7 +35,7 @@ When your computers in clusters run under Linux, you will use Docker in rootless
 ## I.2 Security concerns
 In order to create a fully functional website, here are a few security concerns that you have to tackle:
 
-•✅  Any password stored in your database must be hashed.
+• ✅ Any password stored in your database must be hashed.
 
 • Your website must be protected against SQL injections.
 
@@ -51,7 +51,7 @@ For obvious security reasons, any credentials, API keys, env variables etc... mu
 
 • ✅ The user should be able to choose a unique name that will be displayed on the website.
 
-•✅The user should be able to upload an avatar. If the user doesn’t upload an avatar, a default one must be set.
+• ✅ The user should be able to upload an avatar. If the user doesn’t upload an avatar, a default one must be set.
 
 • ✅ The user should be able to enable two-factor authentication. For instance, Google Authenticator or sending a text message to their phone.
 
@@ -74,15 +74,15 @@ You also have to create a chat for your users:
 
 • The user who has created a new channel is automatically set as the channel owner ❗**_(todo)_** until they leave it.
 
-◦ ✅The channel owner can set a password required to access the channel, change it, and also remove it.
+• ✅ The channel owner can set a password required to access the channel, change it, and also remove it.
 
-◦ ✅The channel owner is a channel administrator. They[Administrators] can set other users as administrators.
+• ✅ The channel owner is a channel administrator. They[Administrators] can set other users as administrators.
 
 ◦ The administrators of a channel can ban or mute users for a limited time.
 
 • The user should be able to invite other users to play a Pong game through the chat interface.
 
-✅ • The user should be able to access other players profiles through the chat interface.
+• ✅ The user should be able to access other players profiles through the chat interface.
 
 ***
 
