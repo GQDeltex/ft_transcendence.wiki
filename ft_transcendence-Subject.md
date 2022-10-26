@@ -55,7 +55,7 @@ For obvious security reasons, any credentials, API keys, env variables etc... mu
 
 - [x] The user should be able to enable two-factor authentication. For instance, Google Authenticator or sending a text message to their phone.
 
-- [ ] The user should be able to add other users as friends and !TODO! see their current status (online, offline, in a game, and so forth).
+- [ ] The user should be able to add other users as friends and ❗**_(todo)_** see their current status (online, offline, in a game, and so forth).
 
 - [ ] Stats (such as: wins and losses, ladder level, achievements, and so forth) have to be displayed on the user profile.
 
