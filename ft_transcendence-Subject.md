@@ -72,7 +72,7 @@ You also have to create a chat for your users:
 
 - [ ] user should be able to block other users. ❗**_(todo)_** This way, they will see no more messages from the account they blocked.
 
-- [ ] The user who has created a new channel is automatically set as the channel owner ❗**_(todo)_** until they leave it.
+- [x] The user who has created a new channel is automatically set as the channel owner until they leave it.
 
 - [x] The channel owner can set a password required to access the channel, change it, and also remove it.
 
@@ -89,9 +89,9 @@ You also have to create a chat for your users:
 ## I.5 Game
 The main purpose of this website is to play Pong versus other players and show everyone how good you are!
 
-- [ ] Therefore, users should be able to play a live Pong game versus another player directly on the website.
+- [x] Therefore, users should be able to play a live Pong game versus another player directly on the website.
 
-- [ ] There must be a matchmaking system: the user can join a queue until they get automatically matched with someone else.
+- [x] There must be a matchmaking system: the user can join a queue until they get automatically matched with someone else.
 
 - [x] It can be a canvas game, or it can be a game rendered in 3D, it can also be ugly, but in any case, it must be faithful to the original Pong (1972).
 
